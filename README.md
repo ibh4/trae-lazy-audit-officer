@@ -3,6 +3,7 @@
 ## 中文说明
 
 ### 项目简介
+<img width="1300" height="860" alt="image" src="https://github.com/user-attachments/assets/9417236d-737f-4c0b-8837-6e67356dbf97" />
 
 **TRAE 防偷懒审计官** 是一个用于审计 AI Agent 执行结果的 SOLO Skill。
 
